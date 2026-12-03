@@ -1,0 +1,12 @@
+# Tested with Python 3.12.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+jupyterlab==4.4.9
+ipykernel==6.30.1
+nbclient==0.10.2
+# Imported only when rerunning the live TESS step.
+astropy==8.0.3
+astroquery==0.4.12
+lightkurve==2.6.0
